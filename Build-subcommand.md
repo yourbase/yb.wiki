@@ -1,3 +1,5 @@
+## `yb build`
+
 To perform a build, you need to download the CLI and create a `.yourbase.yml` file in your project. For example, the `yb` project declares the following YAML:
 
 ```
